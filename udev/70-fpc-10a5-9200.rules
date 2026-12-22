@@ -1,0 +1,10 @@
+# Grant active desktop user access to FPC Disum / FPC1022 fingerprint sensors
+# (10a5:9200, 10a5:9201) without requiring root privileges.
+#
+# Install:
+#   sudo cp udev/70-fpc-10a5-9200.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules
+#   sudo udevadm trigger --subsystem-match=usb --attr-match=idVendor=10a5
+
+SUBSYSTEM=="usb", ATTR{idVendor}=="10a5", ATTR{idProduct}=="9200", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="10a5", ATTR{idProduct}=="9201", MODE="0660", TAG+="uaccess"

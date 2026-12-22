@@ -1,0 +1,16 @@
+# Build output
+build/
+*.o
+*.d
+*.a
+
+# Biometric captures and local templates (never commit)
+*.pgm
+*.raw
+*.fpt
+templates/
+
+# Editor / OS clutter
+.DS_Store
+*.swp
+*~

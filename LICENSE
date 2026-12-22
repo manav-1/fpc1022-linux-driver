@@ -1,0 +1,19 @@
+GNU LESSER GENERAL PUBLIC LICENSE
+Version 2.1, February 1999
+
+Copyright (C) 1991, 1999 Free Software Foundation, Inc.
+51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+This project is licensed under the GNU Lesser General Public License,
+version 2.1 or (at your option) any later version (LGPL-2.1-or-later).
+
+See https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html for the full
+license text.
+
+Note on protocol constants:
+The key-derivation labels used in src/fpc_tls.c ("FPC_HMAC_KEY",
+"FPC_SEALING_KEY", "FPC TLS Keys") document the wire protocol of FPC
+Disum / FPC1022 hardware as disclosed in public community drivers and
+clean-room specifications (see README.md "Protocol References").
